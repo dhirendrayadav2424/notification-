@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TutStar Notification</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: linear-gradient(to bottom right, #e6dbff, #ffffff);
+    }
+    /* Sidebar */
+    .sidebar {
+        width: 200px;
+        background: #ffffff;
+        height: 72vh;
+        float: left;
+        border-radius: 30px;
+        margin-top: 80px;
+    }
+    .sidebar h2 {
+        text-align: center;
+        color: #4a3cff;
+        margin-bottom: 30px;
+    }
+    .sidebar ul {
+        list-style: none;
+        padding: 0;
+        width: 160px;
+        
+        margin-left: 20px;
+    }
+    .sidebar ul li {
+        padding: 12px 20px;
+        color: #555;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    .sidebar ul li.active {
+        background: #7b5cff;
+        color: white;
+        border-radius: 10px;
+    }
+    .sidebar ul li:hover {
+        background: #e1dbff;
+        border-radius: 10px;
+    }
+    /* Main Content */
+    .main {
+        margin-left: 200px;
+        padding: 20px;
+    }
+    .header {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        background: transparent;
+    }
+    .header .profile {
+        background: white;
+        border-radius: 50px;
+        padding: 5px 15px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    }
+    .header .profile img {
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+    }
+    .notification-box {
+        background: rgba(246, 239, 252, 0.7);
+        padding: 15px;
+        border-radius: 22px;
+        box-shadow: 5px 5px 20px rgba(57, 51, 51, 0.445);
+        margin-top: 20px;
+    }
+    .title {
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 15px;
+        
+    }
+    .cancel-card {
+        display: flex;
+        justify-content: space-between;
+        border: 1px solid #020202;
+        padding: 10px;
+        border-radius: 25px;
+        margin-bottom: 10px;
+        align-items: center;
+        background-color: rgb(255, 255, 255);
+        /* box-shadow: #555; */
+    }
+    .cancel-info {
+        display: flex;
+        gap: 50px;
+        
+    }
+    .cancel-info div {
+        font-size: 14px;
+    }
+    .teacher-img {
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        margin-right: 5px;
+    }
+    .next-date {
+        color: #7b5cff;
+        font-weight: 500;
+    }
+      .cancel{
+        height: 50px;
+        width: 50px;
+      }
+
+    .topics {
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        padding: 15px;
+        margin-top: 15px;
+        background-color: #ffffff;
+    }
+    .topics p {
+        margin: 8px 0;
+        font-size: 14px;
+    }
+    .topics p span {
+        font-weight: bold;
+    }
+    .feedback {
+        color: red;
+        font-weight: bold;
+    }
+    .h2{
+       /* margin-top: 50px; */
+        color: #4a3cff;
+        margin-left: 60px;
+        display: flex;
+       
+    }
+</style>
+</head>
+<body>
+
+ <h2 class="h2">Tut<span style="color:black;">Star</span></h2>
+<div class="sidebar">
+    <ul>
+        <li>Schedule</li>
+        <li>Courses</li>
+        <li class="active">Notification</li>
+        <li>Post Doubt</li>
+        <li>Home work</li>
+        <li>Settings</li>
+        <li style="margin-top: 90px;">Logout</li>
+    </ul>
+</div>
+
+<div class="main">
+    <div class="header">
+        <div class="profile">
+            <div>
+                <strong>Abcdef XYZ</strong><br>
+                <small>VII Class</small>
+            </div>
+            <img src="0eca7e002db370d9048889936829b61151783edf.png" alt="profile">
+        </div>
+    </div>
+
+    <div class="notification-box">
+        <div class="title">Class cancel</div>
+
+        <div class="cancel-card">
+            <div class="cancel-info">
+                <div><strong>Course</strong><br>Physics</div>
+                <div><strong>Teacher</strong><br><img src="c90a9735a595a2e138b495f6343571bda03f70e1.png" class="teacher-img">Mrs. Gupta</div>
+                <div><strong>Date</strong><br>01 January 2025</div>
+                <div><strong>Next Date</strong><br class="next-date"><span class="next-date">01 February 2025</span></div>
+            </div>
+           <img class="cancel" src="8b1755e32c63d602136faf5187fc95142cd60b1c.png" alt="CANCELLED">
+        </div>
+
+        <div class="cancel-card">
+            <div class="cancel-info">
+                <div><strong>Course</strong><br>Physics</div>
+                <div><strong>Teacher</strong><br><img src="c90a9735a595a2e138b495f6343571bda03f70e1.png" class="teacher-img">Mrs. Gupta</div>
+                <div><strong>Date</strong><br>01 January 2025</div>
+                <div><strong>Next Date</strong><br>Not Mention</div>
+            </div>
+            <img class="cancel" src="8b1755e32c63d602136faf5187fc95142cd60b1c.png" alt="CANCELLED">
+        </div>
+
+        <div class="topics">
+            <ul>
+            <li> <span>Topic 1 :</span> <span class="feedback">Feedback Submit.</span></p>
+            <li> <span>Homework :</span> e aim to create a learning environment with no pressure on students, focused on real growth.</li>
+            <li> <span>Topic 1 :</span> e aim to create a learning environment with no pressure on students, focused on real growth.</li>
+            <li> <span>Topic 1 :</span> e aim to create a learning environment with no pressure on students, focused on real growth.</li>
+            </ul>    
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
